@@ -1,0 +1,6 @@
+{
+  "phase1": "Logistic Regression",
+  "phase2": "SVM",
+  "combined": "Logistic Regression",
+  "phase3": "XGBoost"
+}

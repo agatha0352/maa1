@@ -1,0 +1,23 @@
+Column,Reason
+EPDS Score,Directly determines EPDS Result.
+EPDS Result,Target variable.
+PHQ9 Score,Derived or direct depression-screening information; potential target leakage.
+PHQ9 Result,Derived or direct depression-screening information; potential target leakage.
+Little interest or pleasure in doing things,Derived or direct depression-screening information; potential target leakage.
+"Feeling down, depressed, or hopeless",Derived or direct depression-screening information; potential target leakage.
+"Trouble falling or staying asleep, or sleeping too much",Derived or direct depression-screening information; potential target leakage.
+Feeling tired or having little energy,Derived or direct depression-screening information; potential target leakage.
+Poor appetite or overeating,Derived or direct depression-screening information; potential target leakage.
+Feeling bad about yourself or that you are a failure or have let yourself or your family down,Derived or direct depression-screening information; potential target leakage.
+rouble concentrating on things,Derived or direct depression-screening information; potential target leakage.
+Moving or speaking or restlessness,Derived or direct depression-screening information; potential target leakage.
+"Thoughts that you would be better off dead, or of hurting yourself",Derived or direct depression-screening information; potential target leakage.
+You have been able to laugh and see the funny side of things,Derived or direct depression-screening information; potential target leakage.
+You have looked forward with enjoyment to things,Derived or direct depression-screening information; potential target leakage.
+You have blamed myself unnecessarily when things went wrong,Derived or direct depression-screening information; potential target leakage.
+You have been anxious or worried for no good reason,Derived or direct depression-screening information; potential target leakage.
+You have felt scared or panicky for no good reason,Derived or direct depression-screening information; potential target leakage.
+You have been so unhappy that you have had difficulty sleeping,Derived or direct depression-screening information; potential target leakage.
+You have felt sad or miserable,Derived or direct depression-screening information; potential target leakage.
+You have been so unhappy that you have been crying,Derived or direct depression-screening information; potential target leakage.
+The thought of harming yourself has occurred ,Derived or direct depression-screening information; potential target leakage.

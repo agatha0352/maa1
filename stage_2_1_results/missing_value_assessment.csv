@@ -1,0 +1,71 @@
+Column,Missing_Count,Missing_Percentage,Data_Type
+Addiction,789,98.625,object
+History of pregnancy loss,613,76.625,object
+Disease before pregnancy,588,73.5,object
+Current monthly income,525,65.625,object
+Age of immediate older children,517,64.625,object
+Monthly income before latest pregnancy,437,54.625,object
+Diseases during pregnancy,371,46.375,object
+Feeling for regular activities,223,27.875,object
+Need for Support,167,20.875,object
+Abuse,38,4.75,object
+Husband’s monthly income,28,3.5,object
+Husband's education level,9,1.125,object
+Education Level,6,0.75,object
+Trust and share feelings,1,0.125,object
+Occupation before latest pregnancy,0,0.0,object
+Marital status,0,0.0,object
+Residence,0,0.0,object
+Age,0,0.0,int64
+sr,0,0.0,int64
+Total children,0,0.0,object
+Number of household members,0,0.0,object
+Family type,0,0.0,object
+Feeling about motherhood,0,0.0,object
+Relationship between father and newborn,0,0.0,object
+Relationship with the newborn,0,0.0,object
+Relationship with husband,0,0.0,object
+Relationship with the in-laws,0,0.0,object
+Number of the latest pregnancy,0,0.0,int64
+Major changes or losses during pregnancy,0,0.0,object
+Recieved Support,0,0.0,object
+Pregnancy plan,0,0.0,object
+Pregnancy length,0,0.0,object
+Fear of pregnancy,0,0.0,object
+Regular checkups,0,0.0,object
+Age of newborn,0,0.0,object
+Mode of delivery,0,0.0,object
+Gender of newborn,0,0.0,object
+Occupation After Your Latest Childbirth,0,0.0,object
+Birth compliancy,0,0.0,object
+Breastfeed,0,0.0,object
+Worry about newborn,0,0.0,object
+Newborn illness,0,0.0,object
+Relax/sleep when newborn is tended ,0,0.0,object
+Relax/sleep when the newborn is asleep,0,0.0,object
+Angry after latest child birth,0,0.0,object
+Depression before pregnancy (PHQ2),0,0.0,object
+Depression during pregnancy (PHQ2),0,0.0,object
+Little interest or pleasure in doing things,0,0.0,object
+"Feeling down, depressed, or hopeless",0,0.0,object
+"Trouble falling or staying asleep, or sleeping too much",0,0.0,object
+Feeling tired or having little energy,0,0.0,object
+Poor appetite or overeating,0,0.0,object
+Feeling bad about yourself or that you are a failure or have let yourself or your family down,0,0.0,object
+rouble concentrating on things,0,0.0,object
+Moving or speaking or restlessness,0,0.0,object
+"Thoughts that you would be better off dead, or of hurting yourself",0,0.0,object
+PHQ9 Score,0,0.0,int64
+PHQ9 Result,0,0.0,object
+You have been able to laugh and see the funny side of things,0,0.0,object
+You have looked forward with enjoyment to things,0,0.0,object
+You have blamed myself unnecessarily when things went wrong,0,0.0,object
+You have been anxious or worried for no good reason,0,0.0,object
+You have felt scared or panicky for no good reason,0,0.0,object
+Things have been getting to you,0,0.0,object
+You have been so unhappy that you have had difficulty sleeping,0,0.0,object
+You have felt sad or miserable,0,0.0,object
+You have been so unhappy that you have been crying,0,0.0,object
+The thought of harming yourself has occurred ,0,0.0,object
+EPDS Score,0,0.0,int64
+EPDS Result,0,0.0,object
