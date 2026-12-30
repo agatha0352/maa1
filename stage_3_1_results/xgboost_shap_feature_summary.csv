@@ -1,0 +1,145 @@
+feature,mean_abs_shap
+categorical__Angry after latest child birth_No,0.18535884
+categorical__Abuse_No,0.096492365
+categorical__Trust and share feelings_No,0.07280067
+categorical__Relax/sleep when the newborn is asleep_No,0.064659745
+categorical__Relationship with husband_Good,0.061174978
+categorical__Worry about newborn_No,0.05804978
+categorical__Recieved Support_High,0.05491228
+categorical__Feeling for regular activities_Tired,0.052848924
+categorical__Relationship with the in-laws_Bad,0.048037335
+categorical__Pregnancy length_10 months,0.047500536
+categorical__Angry after latest child birth_Yes,0.047474205
+categorical__Age of immediate older children_4yr to 6yr,0.046986006
+categorical__Feeling about motherhood_Happy,0.045905873
+categorical__Need for Support_Low,0.03606452
+categorical__Number of household members_6 to 8,0.033333637
+categorical__Fear of pregnancy_No,0.02897358
+categorical__Relationship with the newborn_Neutral,0.028050529
+categorical__Education Level_University,0.027665721
+categorical__Family type_Joint,0.023695983
+categorical__Monthly income before latest pregnancy_More than 30000,0.022910435
+categorical__Major changes or losses during pregnancy_No,0.021019943
+categorical__Recieved Support_Medium,0.020908948
+categorical__Relax/sleep when the newborn is asleep_Yes,0.019546546
+categorical__Relationship with husband_Bad,0.018924342
+categorical__Birth compliancy_No,0.017351644
+categorical__Husband's education level_College,0.017115945
+categorical__Age of newborn_Older than 1.5 year,0.016331447
+categorical__Abuse_Yes,0.0143528385
+categorical__Relationship with the in-laws_Friendly,0.014037293
+categorical__Residence_City,0.013712848
+categorical__Feeling about motherhood_Sad,0.013324256
+categorical__Occupation before latest pregnancy_Housewife,0.01315712
+categorical__Education Level_High School,0.012086902
+categorical__Worry about newborn_Yes,0.011795036
+categorical__Relationship with husband_Friendly,0.011712271
+categorical__Occupation before latest pregnancy_Teacher,0.010361308
+categorical__Feeling for regular activities_Afraid,0.010320784
+numeric__Number of the latest pregnancy,0.0102160275
+categorical__Pregnancy length_Less than 5 months,0.009785927
+categorical__Monthly income before latest pregnancy_5000 to 10000,0.009391076
+numeric__Age,0.009241639
+categorical__Recieved Support_Low,0.009020392
+categorical__Relax/sleep when newborn is tended _No,0.007863466
+categorical__Total children_One,0.007543278
+categorical__Current monthly income_10000 to 20000,0.0067473957
+categorical__Husband's education level_High School,0.0059985328
+categorical__Disease before pregnancy_Chronic Disease,0.0058283675
+categorical__Relationship with the in-laws_Good,0.005807177
+categorical__Occupation After Your Latest Childbirth_Teacher,0.00554703
+categorical__Birth compliancy_Yes,0.0050690975
+categorical__Age of newborn_1 year to 1.5 year,0.0046781045
+categorical__Age of immediate older children_1yr to 3yr,0.004381717
+categorical__Occupation before latest pregnancy_Student,0.0043403837
+categorical__Relationship between father and newborn_Neutral,0.004058701
+categorical__Husband’s monthly income_20000 to 30000,0.0040022926
+categorical__Gender of newborn_Boy,0.0039583617
+categorical__Occupation After Your Latest Childbirth_Student,0.0037258412
+categorical__Pregnancy plan_No,0.0033759947
+categorical__Age of immediate older children_7yr to 12yr,0.0031481187
+categorical__Major changes or losses during pregnancy_Yes,0.0028668956
+categorical__Fear of pregnancy_Yes,0.002834181
+categorical__Number of household members_2 to 5,0.0027757129
+categorical__Relax/sleep when newborn is tended _Yes,0.0026499343
+categorical__Relationship with the in-laws_Neutral,0.0022216076
+categorical__Education Level_High school,0.0021843612
+categorical__Monthly income before latest pregnancy_Less than 5000,0.0021367993
+categorical__Current monthly income_Less than 5000,0.001998116
+categorical__Pregnancy length_9 months,0.0019573448
+categorical__Relationship between father and newborn_Bad,0.0018934897
+categorical__Occupation before latest pregnancy_Service,0.0018070164
+categorical__Total children_Two,0.0017614585
+categorical__Husband's education level_Primary school,0.0017414636
+categorical__Residence_Village,0.0016562
+categorical__Gender of newborn_Girl,0.0016484575
+categorical__Family type_Nuclear,0.0015464643
+categorical__Relationship between father and newborn_Good,0.0013723094
+categorical__Newborn illness_Yes,0.001327897
+categorical__Relationship with husband_Neutral,0.0011640658
+categorical__Mode of delivery_Caesarean Section,0.0011402767
+categorical__Pregnancy length_7 months,0.0010778636
+categorical__Mode of delivery_Normal Delivery,0.0010444295
+categorical__Need for Support_High,0.0009382488
+categorical__Diseases during pregnancy_Non-chronic disease,0.00092445646
+categorical__Pregnancy length_6 months,0.00087230775
+categorical__Husband's education level_University,0.0007610215
+categorical__Newborn illness_No,0.0005609217
+categorical__Husband's education level_High school,0.0005566858
+categorical__Relationship with the newborn_Good,0.0004996372
+categorical__Monthly income before latest pregnancy_20000 to 30000,0.0004953138
+categorical__Husband’s monthly income_Less than 5000,0.00046791355
+categorical__Relationship with the in-laws_Poor,0.00034767235
+categorical__Education Level_College,0.00030431367
+categorical__Relationship with the newborn_Bad,0.00022218056
+categorical__Occupation before latest pregnancy_Other,0.00019715857
+categorical__Relationship with husband_Poor,0.00018773039
+categorical__Education Level_Primary School,0.0
+categorical__Occupation before latest pregnancy_House wife,0.0
+categorical__Occupation before latest pregnancy_Doctor,0.0
+categorical__Occupation before latest pregnancy_Business,0.0
+categorical__Marital status_Married,0.0
+categorical__Education Level_Primary school,0.0
+categorical__Marital status_Divorced,0.0
+categorical__Occupation After Your Latest Childbirth_Service,0.0
+categorical__Occupation After Your Latest Childbirth_House wife,0.0
+categorical__Current monthly income_5000 to 10000,0.0
+categorical__Occupation After Your Latest Childbirth_Other,0.0
+categorical__Current monthly income_20000 to 30000,0.0
+categorical__Occupation After Your Latest Childbirth_Housewife,0.0
+categorical__Occupation After Your Latest Childbirth_Business,0.0
+categorical__Occupation After Your Latest Childbirth_Doctor,0.0
+categorical__Monthly income before latest pregnancy_10000 to 20000,0.0
+categorical__Husband’s monthly income_5000 to 10000,0.0
+categorical__Relationship with the newborn_Very good,0.0
+categorical__Number of household members_9 or more,0.0
+categorical__Addiction_Drugs,0.0
+categorical__Addiction_Smoking,0.0
+categorical__History of pregnancy loss_Still-born Delivery,0.0
+categorical__History of pregnancy loss_Miscarriage,0.0
+categorical__Husband’s monthly income_More than 30000,0.0
+categorical__Addiction_Drinking,0.0
+categorical__Total children_More than Two,0.0
+categorical__Total children_More than two,0.0
+categorical__Disease before pregnancy_Non-Chronic Disease,0.0
+categorical__History of pregnancy loss_Still-born delivery,0.0
+categorical__Current monthly income_More than 30000,0.0
+categorical__Husband's education level_Primary School,0.0
+categorical__Husband’s monthly income_10000 to 20000,0.0
+categorical__Relationship between father and newborn_Very good,0.0
+categorical__Diseases during pregnancy_Chronic Disease,0.0
+categorical__Regular checkups_Yes,0.0
+categorical__Pregnancy plan_Yes,0.0
+categorical__Regular checkups_No,0.0
+categorical__Trust and share feelings_Yes,0.0
+categorical__Pregnancy length_8 months,0.0
+categorical__Feeling about motherhood_Neutral,0.0
+categorical__Need for Support_Medium,0.0
+categorical__Age of newborn_0 to 6 months,0.0
+categorical__Diseases during pregnancy_Non-Chronic Disease,0.0
+categorical__Age of newborn_6 months to 1 year,0.0
+categorical__Diseases during pregnancy_Chronic disease,0.0
+categorical__Age of immediate older children_13yr or more,0.0
+categorical__Breastfeed_Yes,0.0
+categorical__Breastfeed_No,0.0
+categorical__Feeling for regular activities_Worried,0.0

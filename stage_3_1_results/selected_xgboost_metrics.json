@@ -1,0 +1,35 @@
+{
+  "accuracy": 0.575,
+  "precision_macro": 0.5294194194194194,
+  "recall_macro": 0.5300077115866589,
+  "f1_macro": 0.5293823234999705,
+  "roc_auc_ovr_macro": 0.7301622798531052,
+  "pr_auc_macro": 0.5640846206652003,
+  "per_class_precision": [
+    0.7027027027027027,
+    0.58,
+    0.3055555555555556
+  ],
+  "per_class_recall": [
+    0.7428571428571429,
+    0.5576923076923077,
+    0.2894736842105263
+  ],
+  "per_class_f1": [
+    0.7222222222222222,
+    0.5686274509803921,
+    0.2972972972972973
+  ],
+  "per_class_false_negative_rate": [
+    0.2571428571428571,
+    0.4423076923076923,
+    0.7105263157894737
+  ],
+  "model": "class_weighted_xgboost",
+  "selected_model": "class_weighted_xgboost",
+  "target_classes": [
+    "High",
+    "Low",
+    "Medium"
+  ]
+}

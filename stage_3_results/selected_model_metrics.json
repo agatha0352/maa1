@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.55625,
+  "precision_macro": 0.5132657657657659,
+  "recall_macro": 0.5124252940042414,
+  "f1_macro": 0.5122605363984675,
+  "roc_auc_ovr_macro": 0.716361602478945,
+  "pr_auc_macro": 0.5659374160206134,
+  "model": "random_forest",
+  "false_negative_rate_macro": 0.4875747059957586,
+  "selected_model": "random_forest",
+  "target_classes": [
+    "High",
+    "Low",
+    "Medium"
+  ]
+}

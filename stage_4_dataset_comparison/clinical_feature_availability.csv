@@ -1,0 +1,13 @@
+Variable,Exact_Column_Hits,In_Existing_Model,Status
+TSH,None,False,Missing from Bangladesh dataset and existing model
+TPOAb,None,False,Missing from Bangladesh dataset and existing model
+ferritin,None,False,Missing from Bangladesh dataset and existing model
+vitamin D,None,False,Missing from Bangladesh dataset and existing model
+fetal,None,False,Missing from Bangladesh dataset and existing model
+weight,None,False,Missing from Bangladesh dataset and existing model
+hemoglobin,None,False,Missing from Bangladesh dataset and existing model
+thyroid,None,False,Missing from Bangladesh dataset and existing model
+cortisol,None,False,Missing from Bangladesh dataset and existing model
+estradiol,None,False,Missing from Bangladesh dataset and existing model
+progesterone,None,False,Missing from Bangladesh dataset and existing model
+prolactin,None,False,Missing from Bangladesh dataset and existing model

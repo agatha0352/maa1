@@ -1,0 +1,226 @@
+[
+  {
+    "file": "B12_D.xpt",
+    "rows": 9440,
+    "columns": [
+      "SEQN",
+      "LBXB12",
+      "LBDB12SI"
+    ],
+    "duplicate_rows": 0,
+    "duplicate_seqn": 0,
+    "seqn_min": 31128.0,
+    "seqn_max": 41474.0,
+    "numeric_summary": {
+      "SEQN": {
+        "minimum": 31128.0,
+        "median": 36311.5,
+        "maximum": 41474.0,
+        "missing": 0,
+        "non_missing": 9440
+      },
+      "LBXB12": {
+        "minimum": 50.0,
+        "median": 542.0,
+        "maximum": 70200.0,
+        "missing": 1391,
+        "non_missing": 8049
+      },
+      "LBDB12SI": {
+        "minimum": 36.9,
+        "median": 400.0,
+        "maximum": 51807.6,
+        "missing": 1391,
+        "non_missing": 8049
+      }
+    }
+  },
+  {
+    "file": "FERTIN_L.xpt",
+    "rows": 2564,
+    "columns": [
+      "SEQN",
+      "WTPH2YR",
+      "LBXFER",
+      "LBDFERSI"
+    ],
+    "duplicate_rows": 0,
+    "duplicate_seqn": 0,
+    "seqn_min": 130380.0,
+    "seqn_max": 142307.0,
+    "numeric_summary": {
+      "SEQN": {
+        "minimum": 130380.0,
+        "median": 136482.5,
+        "maximum": 142307.0,
+        "missing": 0,
+        "non_missing": 2564
+      },
+      "WTPH2YR": {
+        "minimum": 5.397605346934028e-79,
+        "median": 32116.487072300166,
+        "maximum": 253478.77764529616,
+        "missing": 0,
+        "non_missing": 2564
+      },
+      "LBXFER": {
+        "minimum": 2.05,
+        "median": 38.0,
+        "maximum": 984.0,
+        "missing": 614,
+        "non_missing": 1950
+      },
+      "LBDFERSI": {
+        "minimum": 2.05,
+        "median": 38.0,
+        "maximum": 984.0,
+        "missing": 614,
+        "non_missing": 1950
+      }
+    }
+  },
+  {
+    "file": "LAB18T4.xpt",
+    "rows": 2276,
+    "columns": [
+      "SEQN",
+      "WTSTH2YR",
+      "WTSTH4YR",
+      "LBXT4",
+      "LBDT4SI",
+      "LBXTSH"
+    ],
+    "duplicate_rows": 0,
+    "duplicate_seqn": 0,
+    "seqn_min": 2.0,
+    "seqn_max": 9958.0,
+    "numeric_summary": {
+      "SEQN": {
+        "minimum": 2.0,
+        "median": 5001.5,
+        "maximum": 9958.0,
+        "missing": 0,
+        "non_missing": 2276
+      },
+      "WTSTH2YR": {
+        "minimum": 5.397605346934028e-79,
+        "median": 50334.14397920711,
+        "maximum": 935505.326564511,
+        "missing": 0,
+        "non_missing": 2276
+      },
+      "WTSTH4YR": {
+        "minimum": 5.397605346934028e-79,
+        "median": 26806.519168839248,
+        "maximum": 345844.2865872737,
+        "missing": 0,
+        "non_missing": 2276
+      },
+      "LBXT4": {
+        "minimum": 0.4,
+        "median": 7.5,
+        "maximum": 18.5,
+        "missing": 225,
+        "non_missing": 2051
+      },
+      "LBDT4SI": {
+        "minimum": 5.1,
+        "median": 96.5,
+        "maximum": 238.1,
+        "missing": 225,
+        "non_missing": 2051
+      },
+      "LBXTSH": {
+        "minimum": 0.01,
+        "median": 1.48,
+        "maximum": 81.85,
+        "missing": 226,
+        "non_missing": 2050
+      }
+    }
+  },
+  {
+    "file": "VID_G.xpt",
+    "rows": 8956,
+    "columns": [
+      "SEQN",
+      "LBXVIDMS",
+      "LBDVIDLC",
+      "LBXVD2MS",
+      "LBDVD2LC",
+      "LBXVD3MS",
+      "LBDVD3LC",
+      "LBXVE3MS",
+      "LBDVE3LC"
+    ],
+    "duplicate_rows": 0,
+    "duplicate_seqn": 0,
+    "seqn_min": 62161.0,
+    "seqn_max": 71916.0,
+    "numeric_summary": {
+      "SEQN": {
+        "minimum": 62161.0,
+        "median": 67034.5,
+        "maximum": 71916.0,
+        "missing": 0,
+        "non_missing": 8956
+      },
+      "LBXVIDMS": {
+        "minimum": 7.56,
+        "median": 61.1,
+        "maximum": 375.0,
+        "missing": 1213,
+        "non_missing": 7743
+      },
+      "LBDVIDLC": {
+        "minimum": 5.397605346934028e-79,
+        "median": 5.397605346934028e-79,
+        "maximum": 5.397605346934028e-79,
+        "missing": 1213,
+        "non_missing": 7743
+      },
+      "LBXVD2MS": {
+        "minimum": 1.45,
+        "median": 1.45,
+        "maximum": 229.0,
+        "missing": 1208,
+        "non_missing": 7748
+      },
+      "LBDVD2LC": {
+        "minimum": 5.397605346934028e-79,
+        "median": 1.0,
+        "maximum": 1.0,
+        "missing": 1208,
+        "non_missing": 7748
+      },
+      "LBXVD3MS": {
+        "minimum": 5.21,
+        "median": 58.05,
+        "maximum": 373.67,
+        "missing": 1213,
+        "non_missing": 7743
+      },
+      "LBDVD3LC": {
+        "minimum": 5.397605346934028e-79,
+        "median": 5.397605346934028e-79,
+        "maximum": 5.397605346934028e-79,
+        "missing": 1213,
+        "non_missing": 7743
+      },
+      "LBXVE3MS": {
+        "minimum": 1.16,
+        "median": 3.22,
+        "maximum": 31.16,
+        "missing": 1292,
+        "non_missing": 7664
+      },
+      "LBDVE3LC": {
+        "minimum": 5.397605346934028e-79,
+        "median": 5.397605346934028e-79,
+        "maximum": 1.0,
+        "missing": 1292,
+        "non_missing": 7664
+      }
+    }
+  }
+]
